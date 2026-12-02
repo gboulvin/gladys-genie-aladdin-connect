@@ -12,6 +12,13 @@ the notes of the version's GitHub Release.
 
 ### Added
 
-- First version of the Genie Aladdin Connect integration, created from the Gladys JavaScript template.
+- Genie Aladdin Connect cloud client (email and password, token kept in memory) and one Gladys device per garage door: open/close, "open" sensor and backup battery level.
+- Scene trigger "Garage door opened or closed", scene actions "Open a garage door" and "Close a garage door", and the "Garage doors" dashboard widget.
+- "Test the connection" action, status reported in Gladys, documentation and cover in English, French, German and Spanish.
+
+### Changed
+
+- Removed the demonstration devices and the Open-Meteo weather example of the template; the integration is cloud only.
+- The SDK is at its latest version (0.16.1).
 
 [Unreleased]: https://github.com/gboulvin/gladys-genie-aladdin-connect/commits/main

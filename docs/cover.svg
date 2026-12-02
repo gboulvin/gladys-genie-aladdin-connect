@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 534" width="800" height="534">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b3d6e"/>
+      <stop offset="1" stop-color="#145da0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="534" fill="url(#bg)"/>
+  <!-- garage: house outline and door slats -->
+  <g transform="translate(400 190)">
+    <path d="M-150 20 L0 -90 L150 20 V150 H-150 Z" fill="#0f2f52" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
+    <rect x="-100" y="20" width="200" height="130" rx="4" fill="#e8eef5"/>
+    <g fill="#b9c8d9">
+      <rect x="-100" y="20" width="200" height="22"/>
+      <rect x="-100" y="64" width="200" height="22"/>
+      <rect x="-100" y="108" width="200" height="22"/>
+    </g>
+    <!-- up arrow: the door opens -->
+    <path d="M0 -20 L28 8 H10 V40 H-10 V8 H-28 Z" fill="#f5a400" transform="translate(0 20)"/>
+  </g>
+  <text x="400" y="400" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="64" font-weight="700" fill="#ffffff">Genie Aladdin Connect</text>
+  <text x="400" y="452" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="28" fill="#f5a400">Garage doors for Gladys Assistant</text>
+</svg>
