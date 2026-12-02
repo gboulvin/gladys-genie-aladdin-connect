@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-02
+
 ### Added
 
 - Genie Aladdin Connect cloud client (email and password, token kept in memory) and one Gladys device per garage door: open/close, "open" sensor and backup battery level.
@@ -21,4 +23,5 @@ the notes of the version's GitHub Release.
 - Removed the demonstration devices and the Open-Meteo weather example of the template; the integration is cloud only.
 - The SDK is at its latest version (0.16.1).
 
-[Unreleased]: https://github.com/gboulvin/gladys-genie-aladdin-connect/commits/main
+[Unreleased]: https://github.com/gboulvin/gladys-genie-aladdin-connect/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/gboulvin/gladys-genie-aladdin-connect/releases/tag/v1.1.0
