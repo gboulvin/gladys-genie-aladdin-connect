@@ -220,3 +220,17 @@ test('the manifest is cloud only and every text is in en, fr, de and es', () => 
 test('the credentials are never declared as plain text', () => {
   assert.equal(manifest.config_schema.find((f) => f.key === 'password').type, 'secret');
 });
+
+test('declaring catalog countries requires Gladys >= 5.3.0', () => {
+  // the United States and Canada: the catalog of an instance located elsewhere
+  // hides the integration from its browse views (the search still finds it).
+  // Older cores reject the field as unknown, hence the minimum version.
+  assert.deepEqual(manifest.countries, ['US', 'CA']);
+  for (const code of manifest.countries) {
+    assert.match(code, /^[A-Z]{2}$/);
+  }
+  assert.ok(
+    isAtLeast(minGladysVersion(), [5, 3, 0]),
+    `countries requires gladys_version >= 5.3.0, got "${manifest.gladys_version}"`,
+  );
+});
