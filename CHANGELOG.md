@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-12-05
+
 ### Changed
 
 - Declared for the United States and Canada only (`countries: ["US", "CA"]`):
@@ -29,5 +31,6 @@ the notes of the version's GitHub Release.
 - Removed the demonstration devices and the Open-Meteo weather example of the template; the integration is cloud only.
 - The SDK is at its latest version (0.16.1).
 
-[Unreleased]: https://github.com/gboulvin/gladys-genie-aladdin-connect/compare/v1.1.0...HEAD
+[Unreleased]: https://github.com/gboulvin/gladys-genie-aladdin-connect/compare/v1.2.0...HEAD
+[1.2.0]: https://github.com/gboulvin/gladys-genie-aladdin-connect/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/gboulvin/gladys-genie-aladdin-connect/releases/tag/v1.1.0
